@@ -14,6 +14,7 @@ Supported Transformation Technologies:
 	- Remove
 	- Replace
 	- Substring
+	- Format
 
 2. Regular Expressions
 
